@@ -10,7 +10,7 @@
       "docs": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
       "open_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -24,7 +24,7 @@
       "docs": "https://nvd.nist.gov/developers/vulnerabilities",
       "open_url": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2021-44228",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -38,7 +38,7 @@
       "docs": "https://github.com/CVEProject/cvelistV5",
       "open_url": "https://cveawg.mitre.org/api/cve/CVE-2021-44228",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -52,7 +52,7 @@
       "docs": "https://google.github.io/osv.dev/api/",
       "open_url": "https://api.osv.dev/v1/vulns/GHSA-jfh8-c2jp-5v3q",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -66,7 +66,7 @@
       "docs": "https://docs.github.com/en/rest/security-advisories/global-advisories",
       "open_url": "https://api.github.com/advisories?per_page=1",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -80,7 +80,7 @@
       "docs": "https://api.first.org/epss",
       "open_url": "https://api.first.org/data/v1/epss?cve=CVE-2021-44228",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -94,7 +94,7 @@
       "docs": "https://attack.mitre.org/resources/attack-data-and-tools/",
       "open_url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/index.json",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -106,11 +106,11 @@
       "role": "aggregator",
       "holds": "Software and feeds for sharing threat indicators",
       "docs": "https://www.misp-project.org/feeds/",
-      "open_url": null,
+      "open_url": "https://www.circl.lu/doc/misp/feed-osint/manifest.json",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
-        "open_url": null
+        "open_url": 200
       }
     },
     {
@@ -122,7 +122,7 @@
       "docs": "https://urlhaus.abuse.ch/api/",
       "open_url": null,
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": null
       }
@@ -134,11 +134,11 @@
       "role": "aggregator",
       "holds": "Threat indicators shared by its members",
       "docs": "https://otx.alienvault.com/api",
-      "open_url": null,
+      "open_url": "https://otx.alienvault.com/api/v1/indicators/domain/example.com/general",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
-        "open_url": null
+        "open_url": 200
       }
     },
     {
@@ -150,7 +150,7 @@
       "docs": "https://haveibeenpwned.com/API/v3",
       "open_url": "https://haveibeenpwned.com/api/v3/breach/Adobe",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -159,12 +159,12 @@
       "id": "shodan",
       "name": "Shodan",
       "operator": "Shodan",
-      "role": "aggregator",
+      "role": "authority",
       "holds": "Internet-facing devices and services",
       "docs": "https://developer.shodan.io/api",
       "open_url": "https://internetdb.shodan.io/1.1.1.1",
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": 200
       }
@@ -178,7 +178,7 @@
       "docs": "https://api.hackerone.com/",
       "open_url": null,
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": null
       }
@@ -192,7 +192,7 @@
       "docs": "https://docs.recordedfuture.com/reference",
       "open_url": null,
       "checked": {
-        "on": "2026-12-24",
+        "on": "2026-12-25",
         "docs": 200,
         "open_url": null
       }
