@@ -7,7 +7,7 @@ Written by `python catalog.py render` from `sources.json`. Do not edit by hand.
 | Source | What it holds | Run by | Role | Works without an account | Checked |
 |---|---|---|---|---|---|
 | [CVE List](https://github.com/CVEProject/cvelistV5) | The original CVE records | CVE Program | authority | [Yes](https://cveawg.mitre.org/api/cve/CVE-2021-44228) | 2026-12-25 |
-| [Exploit Prediction Scoring System](https://api.first.org/epss) | Daily estimated chance that a CVE will be exploited | FIRST | authority | [Yes](https://api.first.org/data/v1/epss?cve=CVE-2021-44228) | 2026-12-25 |
+| [Exploit Prediction Scoring System](https://api.first.org/epss) | Daily estimate of the chance that a CVE will be exploited in the next 30 days | FIRST | authority | [Yes](https://api.first.org/data/v1/epss?cve=CVE-2021-44228) | 2026-12-25 |
 | [GitHub Advisory Database](https://docs.github.com/en/rest/security-advisories/global-advisories) | Reviewed advisories for open source packages | GitHub | aggregator | [Yes](https://api.github.com/advisories?per_page=1) | 2026-12-25 |
 | [HackerOne](https://api.hackerone.com/) | Bug bounty programs and disclosed reports | HackerOne | aggregator | Not tested | 2026-12-25 |
 | [Have I Been Pwned](https://haveibeenpwned.com/API/v3) | Known data breaches and exposed passwords | Have I Been Pwned | aggregator | [Yes](https://haveibeenpwned.com/api/v3/breach/Adobe) | 2026-12-25 |
